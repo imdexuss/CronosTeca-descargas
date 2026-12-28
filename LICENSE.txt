@@ -1,0 +1,37 @@
+LICENCIA DE USO DE CRONOSTECA
+Copyright © 2026 La Finquita Studio. Todos los derechos reservados.
+
+CronosTeca es gratuita (Freeware) y de código cerrado. Al usarla aceptas estas
+condiciones.
+
+1. Uso. Puedes instalar y usar CronosTeca gratis, en todos los Mac que quieras,
+   para fines personales y profesionales, incluidos los trabajos cobrados.
+
+2. Tus sonidos y tus proyectos son tuyos. CronosTeca no adquiere ningún
+   derecho sobre lo que hagas con la aplicación. Usar tus librerías de sonido
+   sigue sujeto a las licencias de quienes las publican.
+
+3. Límites. Sin permiso escrito de La Finquita Studio no puedes vender,
+   alquilar, modificar ni volver a publicar CronosTeca, ni quitar sus avisos de
+   autoría. Para compartirla, enlaza la página oficial de descarga. Tampoco
+   puedes descompilarla ni aplicarle ingeniería inversa, salvo en lo que la ley
+   permita aunque este texto diga lo contrario.
+
+4. Componentes de terceros. CronosTeca incluye software de código abierto con
+   sus propias licencias, que figuran en THIRD_PARTY_NOTICES.txt. Esas licencias
+   prevalecen para esos componentes.
+
+5. Privacidad. CronosTeca funciona sin internet y no envía datos. Los registros
+   de diagnóstico se guardan solo en tu Mac.
+
+6. Sin garantía. CronosTeca se ofrece "tal cual", sin garantías de ningún tipo,
+   expresas o implícitas. En la medida en que la ley lo permita, La Finquita
+   Studio no responde de los daños o pérdidas de datos derivados de su uso.
+   Conserva siempre copias de seguridad de tus archivos.
+
+7. Fin de la licencia. Termina si incumples estas condiciones; en ese caso debes
+   dejar de usar CronosTeca y borrar tus copias.
+
+Pro Tools es una marca de Avid Technology, Inc. REAPER es de Cockos
+Incorporated. CronosTeca no está afiliada a ninguna de las dos ni cuenta con su
+aprobación.
