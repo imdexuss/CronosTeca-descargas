@@ -1,71 +1,71 @@
 # CronosTeca
 
-[English](README.en.md) · [cronosteca.com](https://cronosteca.com)
+[Español](README.es.md) · [cronosteca.com](https://cronosteca.com/en.html)
 
-Busca, escucha, prepara y envía tus sonidos directo a Pro Tools o REAPER. App gratuita y nativa para macOS, que funciona sin internet.
+Find, hear, prep and send your sounds straight to Pro Tools or REAPER. A free native app for macOS that works without internet.
 
-**[Descargar CronosTeca 1.0 Beta](../../releases/latest/download/CronosTeca.dmg)** · Mac con chip Apple (M1 o posterior) y macOS 15 o superior
+**[Download CronosTeca 1.0 Beta](../../releases/latest/download/CronosTeca.dmg)** · Mac with an Apple chip (M1 or later) and macOS 15 or later
 
-![CronosTeca con un sonido de puerta: la lista arriba y, abajo, su onda sobre el espectrograma con un tramo elegido](img/preparar.webp)
+![CronosTeca with a door sound: the list on top and, below, its waveform over the spectrogram with a region selected](img/preparar-en.webp)
 
-> CronosTeca es gratuita, pero no es open source. Este repositorio sirve para descargarla; no contiene su código.
+> CronosTeca is free, but it is not open source. This repository is for downloading it; it does not contain its code.
 
-## Qué hace
+## What it does
 
-- **Buscar.** Búsqueda instantánea en tus hojas CSV y Excel, los metadatos y los nombres de archivo, con categorías UCS en español e inglés.
-- **Escuchar y ver.** Recorre la lista con el teclado y mira la onda sobre el espectrograma.
-- **Preparar.** Elige un tramo, los canales, el volumen y el tono, y óyelo en tiempo real.
-- **Enviar.** `⌘P` lo manda a la pista elegida de Pro Tools y `⌘R` a REAPER. A cualquier otro DAW, arrástralo.
-- **Encontrar parecidos.** A partir de un sonido, los que más se le parecen de tu librería.
+- **Search.** Instant search across your CSV and Excel sheets, metadata and file names, with UCS categories in English and Spanish.
+- **Listen and see.** Move through the list with your keyboard and see the waveform over the spectrogram.
+- **Prep.** Pick a region, channels, volume and pitch, and hear it in real time.
+- **Send.** `⌘P` sends it to the selected Pro Tools track and `⌘R` to REAPER. For any other DAW, drag it.
+- **Find similar sounds.** Start from one and get its closest matches in your library.
 
-Solo lee tu librería: no mueve ni modifica tus sonidos, y a tu DAW le entrega siempre una copia. No envía datos a ningún sitio.
+It only reads your library: it does not move or change your sounds, and it always gives your DAW a copy. It does not send data anywhere.
 
-![Lista de sonidos parecidos a un golpe de metal, con el porcentaje de parecido de cada uno](img/parecidos.webp)
+![List of sounds similar to a metal hit, with the match percentage of each one](img/parecidos-en.webp)
 
-[Video: aprende a usarla en 5 minutos](https://cronosteca.com/#recorrido)
+[Video: learn to use it in 5 minutes](https://cronosteca.com/en.html#recorrido)
 
-## Requisitos
+## Requirements
 
-- Mac con chip Apple y macOS 15 o superior. No funciona en los Mac con Intel ni en Windows.
-- Para el envío directo: REAPER, o Pro Tools 2025.06 o posterior. En versiones anteriores de Pro Tools, arrastra el sonido a la pista.
+- Mac with an Apple chip and macOS 15 or later. It does not work on Intel Macs or on Windows.
+- To send directly: REAPER, or Pro Tools 2025.06 or later. In earlier versions of Pro Tools, drag the sound to the track.
 
-## Instalar
+## Install
 
-macOS te pedirá confirmar que quieres abrirla, porque la app no está registrada en el programa de pago de desarrolladores de Apple. No significa que haya encontrado un problema.
+macOS will ask you to confirm that you want to open it, because the app is not registered in Apple's paid developer program. It does not mean it found a problem.
 
-1. Abre `CronosTeca.dmg` y arrastra CronosTeca a **Aplicaciones**.
-2. Ábrela desde ahí y cierra el aviso con **Listo** (o **Aceptar**). No pulses *Mover al basurero* (o *Trasladar a la Papelera*): borraría la app.
-3. En el menú Apple > **Configuración del Sistema** (o **Ajustes del Sistema**) > **Privacidad y seguridad**, baja hasta **Seguridad** y pulsa **Abrir de todos modos** (o **Abrir igualmente**). Solo se hace una vez.
-4. Pulsa **Choose folder…** y elige la carpeta de tus sonidos.
+1. Open `CronosTeca.dmg` and drag CronosTeca to **Aplicaciones** (Applications).
+2. Open it from there and close the warning with **Done**. Do not click *Move to Trash*: it would delete the app.
+3. In the Apple menu > **System Settings** > **Privacy & Security**, scroll down to **Security** and click **Open Anyway**. You only do this once.
+4. Click **Choose folder…** and pick the folder with your sounds.
 
-Hazlo solo si la descargaste de [cronosteca.com](https://cronosteca.com) o de este repositorio. Si macOS dice que **está dañada** o que **contiene software malicioso**, no la abras: bórrala, descárgala otra vez y, si se repite, escríbenos.
+Do this only if you downloaded it from [cronosteca.com](https://cronosteca.com/en.html) or from this repository. If macOS says it **is damaged** or **contains malware**, do not open it: delete it, download it again and, if it happens again, write to us.
 
-Para comprobar la descarga, compara su huella con la que aparece en [Releases](../../releases/latest):
+To check the download, compare its SHA-256 with the one shown in [Releases](../../releases/latest):
 
 ```bash
 shasum -a 256 ~/Downloads/CronosTeca.dmg
 ```
 
-La app no avisa de versiones nuevas. Para actualizarla, descarga la nueva y reemplaza la anterior en Aplicaciones: tus favoritos y proyectos se conservan. Para saber cuándo sale una, pulsa **Watch > Custom > Releases** en este repositorio.
+The app does not tell you about new versions. To update it, download the new one and replace the old one in Applications: your favorites and projects are kept. To know when one comes out, click **Watch > Custom > Releases** in this repository.
 
-## Ayuda y errores
+## Help and problems
 
-Abre un [Issue](../../issues) o escribe a [lafinquitastudio@gmail.com](mailto:lafinquitastudio@gmail.com). Cuenta qué hacías, qué pasó y si se repite, con la versión de CronosTeca, la de macOS y el modelo de tu Mac. Los Issues son públicos: no pongas en ellos datos privados.
+Open an [Issue](../../issues) or write to [lafinquitastudio@gmail.com](mailto:lafinquitastudio@gmail.com). Tell us what you were doing, what happened and whether it happens again, with your CronosTeca version, your macOS version and your Mac model. Issues are public: do not put private information in them.
 
-Hay más respuestas en las [preguntas frecuentes](https://cronosteca.com/#preguntas).
+There are more answers in the [frequently asked questions](https://cronosteca.com/en.html#preguntas).
 
-## Apoyar
+## Support
 
-CronosTeca es gratis y apoyarla es opcional: [cómo donar](https://cronosteca.com/#apoyo).
+CronosTeca is free and supporting it is optional: [how to donate](https://cronosteca.com/en.html#apoyo).
 
-<a href="https://ko-fi.com/K2G02CXX6Z"><img src="img/kofi.png" height="44" alt="Apóyame en Ko-fi"></a> <a href="https://paypal.me/lafinquitastudio"><img src="img/paypal.svg" height="44" alt="Donar con PayPal"></a>
+<a href="https://ko-fi.com/K2G02CXX6Z"><img src="img/kofi.png" height="44" alt="Support me on Ko-fi"></a> <a href="https://paypal.me/lafinquitastudio"><img src="img/paypal.svg" height="44" alt="Donate with PayPal"></a>
 
-**Desde Ecuador, con De Una!** Abre la app en tu teléfono y escanea este código. Antes de confirmar, comprueba el nombre de quien recibe.
+**From Ecuador, with De Una!** Open the app on your phone and scan this code. Before confirming, check the recipient’s name.
 
-<img src="img/deuna.png" width="200" alt="Código QR para donar con De Una!">
+<img src="img/deuna.png" width="200" alt="QR code to donate with De Una!">
 
-## Licencia
+## License
 
-Freeware, para uso personal y comercial, también en trabajos cobrados. Al descargarla aceptas la [licencia](LICENSE.txt) y las [condiciones y la privacidad](https://cronosteca.com/legal.html). Los componentes de otros están en [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+Freeware, for personal and commercial use, including paid work. By downloading it you accept the license ([Spanish](LICENSE.txt), which is the one that applies, and [English translation](LICENSE.en.txt)) and the [terms and privacy policy](https://cronosteca.com/legal-en.html). Third-party components are listed in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
-© 2026 La Finquita Studio, estudio de diseño sonoro y Foley en Quito, Ecuador.
+© 2026 La Finquita Studio, a sound design and Foley studio in Quito, Ecuador.
