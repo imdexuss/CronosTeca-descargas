@@ -38,7 +38,7 @@ macOS will ask you to confirm that you want to open it, because the app is not r
 3. In the Apple menu > **System Settings** > **Privacy & Security**, scroll down to **Security** and click **Open Anyway**. You only do this once.
 4. Click **Choose folder…** and pick the folder with your sounds.
 
-Do this only if you downloaded it from [cronosteca.com](https://cronosteca.com/en.html) or from this repository. If macOS says it **is damaged** or **contains malware**, do not open it: delete it, download it again and, if it happens again, write to us.
+Do this only if you downloaded it from [cronosteca.com](https://cronosteca.com/en.html) or from this repository.
 
 To check the download, compare its SHA-256 with the one shown in [Releases](../../releases/latest):
 

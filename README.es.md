@@ -38,7 +38,7 @@ macOS te pedirá confirmar que quieres abrirla, porque la app no está registrad
 3. En el menú Apple > **Configuración del Sistema** (o **Ajustes del Sistema**) > **Privacidad y seguridad**, baja hasta **Seguridad** y pulsa **Abrir de todos modos** (o **Abrir igualmente**). Solo se hace una vez.
 4. Pulsa **Choose folder…** y elige la carpeta de tus sonidos.
 
-Hazlo solo si la descargaste de [cronosteca.com](https://cronosteca.com) o de este repositorio. Si macOS dice que **está dañada** o que **contiene software malicioso**, no la abras: bórrala, descárgala otra vez y, si se repite, escríbenos.
+Hazlo solo si la descargaste de [cronosteca.com](https://cronosteca.com) o de este repositorio.
 
 Para comprobar la descarga, compara su huella con la que aparece en [Releases](../../releases/latest):
 
