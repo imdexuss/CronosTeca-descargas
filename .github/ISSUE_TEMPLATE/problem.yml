@@ -1,0 +1,34 @@
+name: Report a problem · Reportar un problema
+description: Something does not work as expected · Algo no funciona como debería
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Spanish. Issues are public: do not include private information.
+        Escribe en español o inglés. Los Issues son públicos: no pongas datos privados.
+  - type: textarea
+    id: what
+    attributes:
+      label: What were you doing and what happened? · ¿Qué hacías y qué pasó?
+      description: Tell us if it happens again when you repeat it. · Cuéntanos si se repite al volver a intentarlo.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: CronosTeca version · Versión de CronosTeca
+      placeholder: 1.0 Beta
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model and macOS version · Modelo de Mac y versión de macOS
+      placeholder: MacBook Air M1, macOS 15.2
+    validations:
+      required: true
+  - type: input
+    id: daw
+    attributes:
+      label: DAW and version, if it matters · DAW y versión, si tiene que ver
+      placeholder: REAPER 7

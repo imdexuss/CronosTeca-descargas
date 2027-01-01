@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Frequently asked questions
+    url: https://cronosteca.com/en.html#preguntas
+    about: Installing, updating and sending to your DAW.
+  - name: Preguntas frecuentes
+    url: https://cronosteca.com/#preguntas
+    about: Instalar, actualizar y enviar a tu DAW.
